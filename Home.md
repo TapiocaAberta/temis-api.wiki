@@ -16,6 +16,7 @@
 * Trocar gráficos para "barra" ao invés de "pizza", trocar para hightcharts ou outro;
 * Mostrar a presença dos Vereadores na página de autores, bem como fazer o scrapping e parser dos dados;
 * Funcionalidade para ver os votos que o autor fez em leis (**Procurar esta informação**)
+* Reportar erro na página de lei e autor, como classificação ou nome errados etc. E nos avisar por email
 
 ### 2.0-GA
 
