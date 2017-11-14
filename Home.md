@@ -1,5 +1,4 @@
 ## Plano de Release para o Projeto Temis
-***
 
 ### 2.0-Alpha1
 
