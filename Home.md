@@ -7,9 +7,8 @@
 * Listar Todos os autores;
 * Classificar as leis;
 * Votar no rating das leis (Relevânvia);
-* Tela de Ranking mostrando os gráficos (pizza) por Tipo, Classificação e Situação;
+* Tela de Ranking mostrando os gráficos (barra) por Tipo, Classificação e Situação;
 * Na tela de autor mostrar as propostas e também os gráficos
-* Trocar gráficos para "barra" ao invés de "pizza", trocar para hightcharts ou outro;
 
 ### 2.0-Alpha2
 
